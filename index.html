@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  
+.box1{
+    background-color:gray;
+    color: white;
+}
+.box2{
+    background-color: aqua;
+     color: white;
+     grid-column: span 3;
+}
+.box3{
+    background-color: aquamarine;
+     color: white;
+     grid-column: span 4;
+}
+.box4{
+    background-color: blueviolet;
+     color: white;
+     grid-column: span 2;
+     grid-row: span 2;
+}
+.box5{
+    background-color: brown;
+     grid-column: 4/5;
+}
+.box6{
+    background-color: cadetblue;
+     grid-column: 4/5;
+}
+.box7{
+    background-color: chocolate;
+     grid-column: 1 / -1;
+}
+      .container{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: 70px 500px 100px 100px 100px 100px ;
+
+}
+@media ( max-width: 750px) {
+    .container{
+        grid-template-rows: 70px 400px 400px 200px 200px;
+    }
+    .box1{
+grid-column: 1 / -1;
+    }
+      .box2{
+        grid-row: 3/-1;
+        grid-column: span 1;
+    }
+  
+       .box4{
+        grid-row:span 1 ;
+        grid-column:2/ -1;
+    }
+    
+  
+   .box6{
+        grid-row: 5;
+        grid-column: 2/ 4;
+    }
+    
+       .box7{
+        grid-row: 4 /5;
+        grid-column: 2 /-1;
+    }
+    
+}
+
+@media ( max-width: 440px ) {
+.container{
+    grid-template-columns: 1fr;
+    grid-template-rows:repeat(2,70px) repeat(2, 150px) repeat(3,100px) ;
+
+}
+[ class^="box"] {
+    grid-column: 1 / -1;
+    grid-row: auto;
+}   
+.box7{
+    grid-row: 5;
+}
+.box6{
+    grid-row: 6;
+}
+}
+
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">HEADER</div>
+        <div class="box2">MENU</div>
+        <div class="box3">HERO</div>
+        <div class="box4">MAIN</div>
+        <div class="box5">IMAGE</div>
+        <div class="box6">EXTRA</div>
+        <div class="box7">BANNER</div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
